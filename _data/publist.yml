@@ -1,3 +1,10 @@
+- title: "Electromagnetic responses induced by one- and two-body nuclear currents in inclusive electron-nucleus scattering"
+  authors: K. Niewczas, A. Kumar Jha, R. González-Jiménez, N. Jachowicz, A. Nikolakopoulos, and J. Ryckebusch
+  link:
+    url: https://arxiv.org/abs/2608.31044
+    display: arXiv:2608.31044 (2026)
+  highlight: 0
+
 - title: "Azimuthal asymmetry in exclusive quasi-elastic neutrino-nucleus interactions"
   image: phiss.png
   description: The general azimuthal angle distribution of quasi-elastic neutrino-nucleus interactions was theoretically derived. This distribution exhibits a preference for scattering out of the lepton plane, caused by the parity-violating nature of the weak interaction. It was proven that only models incorporating the distortion of the final nucleon could explain this effect, questioning the validity of plane wave descriptions of this nucleon in exclusive measurements.
@@ -6,6 +13,13 @@
      url: https://arxiv.org/abs/2605.26877
      display: arXiv (2026)
   highlight: 1
+
+- title: "Two-body current and axial form factor effects in charged-current quasielastic neutrino-nucleus scattering within the NEUT event generator"
+  authors: T. Franco-Munoz, J. McKean, J. García-Marcos, M. Hooft, R. González-Jiménez, N. Jachowicz, and J. M. Udías
+  link:
+    url: https://doi.org/10.1103/xkh8-9mrh
+    display: Physical Review D 114, 033006 (2026)
+  highlight: 0
 
 - title: "Optimizing the description of the Delta region in the Ghent Hybrid model for single-pion production"
   image: optimizing.png
